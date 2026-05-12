@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-multipart
+python-jose[cryptography]
+passlib[argon2]
+google-generativeai
+python-dotenv
+torch
+torchvision
+pillow
+numpy
+opencv-python
+matplotlib

@@ -1,0 +1,25 @@
+# Python
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Uploads / Media
+backend/static/uploads/
+*.webp
+*.crdownload
+*.pptx
+
+# OS generated files
+.DS_Store
+Thumbs.db
